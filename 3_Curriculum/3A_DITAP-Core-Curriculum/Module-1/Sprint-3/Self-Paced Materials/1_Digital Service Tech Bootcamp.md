@@ -563,60 +563,60 @@ This glossary establishes the foundational vocabulary needed to navigate open-so
 
 **1\. FOSS vs. OSS** (Free and Open Source Software vs. Open Source Software)
 
-* **Definition:** FOSS refers to software distributed under licenses that grant users the legal rights to inspect, run, modify, and redistribute the code. "Free" refers to software freedoms and legal liberties, not a zero price. OSS generally emphasizes open, collaborative development practices and transparent workflows.  
-* **Acquisition Context:** The terms are frequently used interchangeably across federal policy, but legal rights in government systems derive strictly from the terms of the copyright license—whether permissive (such as MIT or Apache 2.0) or copyleft (such as GPL)—not from whether the code is publicly viewable on the internet.
+    * **Definition:** FOSS refers to software distributed under licenses that grant users the legal rights to inspect, run, modify, and redistribute the code. "Free" refers to software freedoms and legal liberties, not a zero price. OSS generally emphasizes open, collaborative development practices and transparent workflows.  
+    * **Acquisition Context:** The terms are frequently used interchangeably across federal policy, but legal rights in government systems derive strictly from the terms of the copyright license—whether permissive (such as MIT or Apache 2.0) or copyleft (such as GPL)—not from whether the code is publicly viewable on the internet.
 
 **2\. Upstream vs. Downstream**
 
-* **Definition:** "Upstream" refers to the original public project repository where primary core development and shared community maintenance occur. "Downstream" refers to customized, local agency implementations or derivative applications that incorporate the upstream software.  
-* **Acquisition Context:** Requiring delivery contractors to submit bug fixes, security patches, and generic enhancements back upstream ensures the broader community maintains the code over time, eliminating the long-term agency cost of maintaining an isolated, custom version.
+    * **Definition:** "Upstream" refers to the original public project repository where primary core development and shared community maintenance occur. "Downstream" refers to customized, local agency implementations or derivative applications that incorporate the upstream software.  
+    * **Acquisition Context:** Requiring delivery contractors to submit bug fixes, security patches, and generic enhancements back upstream ensures the broader community maintains the code over time, eliminating the long-term agency cost of maintaining an isolated, custom version.
 
 **3\. Repository**
 
-* **Definition:** A centralized, version-controlled storage location (typically hosted on platforms like GitHub or GitLab) containing source code, commit history, configuration scripts, documentation, and issue-tracking records.  
-* **Acquisition Context:** The repository serves as an auditable record of system provenance and team conduct. In federal contracts, solicitations should mandate that all custom-developed software be hosted in version-controlled repositories owned and controlled by the government, rather than stored in private vendor systems.
+    * **Definition:** A centralized, version-controlled storage location (typically hosted on platforms like GitHub or GitLab) containing source code, commit history, configuration scripts, documentation, and issue-tracking records.  
+    * **Acquisition Context:** The repository serves as an auditable record of system provenance and team conduct. In federal contracts, solicitations should mandate that all custom-developed software be hosted in version-controlled repositories owned and controlled by the government, rather than stored in private vendor systems.
 
 **4\. Fork**
 
-* **Definition:** An independent copy of a codebase taken from an existing project. A public/collaborative fork is created to develop features or test changes before contributing them back upstream. A divergent/private fork is created when an organization isolates a copy of the code and stops synchronizing with the parent project.  
-* **Acquisition Context:** A vendor that maintains a permanent, diverging private fork cuts the agency off from upstream security patches, creating severe technical debt and vendor lock-in.
+    * **Definition:** An independent copy of a codebase taken from an existing project. A public/collaborative fork is created to develop features or test changes before contributing them back upstream. A divergent/private fork is created when an organization isolates a copy of the code and stops synchronizing with the parent project.  
+    * **Acquisition Context:** A vendor that maintains a permanent, diverging private fork cuts the agency off from upstream security patches, creating severe technical debt and vendor lock-in.
 
 **5\. Maintainer**
 
-* **Definition:** The individuals, steering committees, or foundation members who hold direct administrative and commit authority over a software repository, responsible for setting project roadmaps, reviewing pull requests, and merging changes.  
-* **Acquisition Context:** Open-source maintainers are not commercial software vendors bound by service-level agreements (SLAs). Government solicitations cannot demand that upstream maintainers accept contractor pull requests; contracts must instead evaluate vendor stewardship by measuring appropriate submission, maintainer coordination, and documented disposition.
+    * **Definition:** The individuals, steering committees, or foundation members who hold direct administrative and commit authority over a software repository, responsible for setting project roadmaps, reviewing pull requests, and merging changes.  
+    * **Acquisition Context:** Open-source maintainers are not commercial software vendors bound by service-level agreements (SLAs). Government solicitations cannot demand that upstream maintainers accept contractor pull requests; contracts must instead evaluate vendor stewardship by measuring appropriate submission, maintainer coordination, and documented disposition.
 
 **6\. Contributor / Contribution**
 
-* **Definition:** Any individual or organization that participates in the evolution of an open-source project. Contributions extend far beyond writing lines of code to include documentation, issue triage, accessibility audits, security testing, and coordinated vulnerability disclosure.  
-* **Acquisition Context:** When conducting market research, buyers should look for evidence of active vendor engagement in relevant components of a project to distinguish active "Makers" from passive consumers.
+    * **Definition:** Any individual or organization that participates in the evolution of an open-source project. Contributions extend far beyond writing lines of code to include documentation, issue triage, accessibility audits, security testing, and coordinated vulnerability disclosure.  
+    * **Acquisition Context:** When conducting market research, buyers should look for evidence of active vendor engagement in relevant components of a project to distinguish active "Makers" from passive consumers.
 
 **7\. Digital Public Goods (DPGs)**
 
-* **Definition:** Open-source software, open data, open AI models, open standards, and open content vetted against the Digital Public Goods Standard for public-benefit goals, open licensing, privacy protection, and "do no harm" criteria.  
-* **Acquisition Context:** Buyer Caution: Recognition on a DPG registry does not prove that a tool is secure, FedRAMP-compliant, or suitable for an agency’s specific mission requirements. Independent verification and supply-chain risk assessments remain mandatory.
+    * **Definition:** Open-source software, open data, open AI models, open standards, and open content vetted against the Digital Public Goods Standard for public-benefit goals, open licensing, privacy protection, and "do no harm" criteria.  
+    * **Acquisition Context:** Buyer Caution: Recognition on a DPG registry does not prove that a tool is secure, FedRAMP-compliant, or suitable for an agency’s specific mission requirements. Independent verification and supply-chain risk assessments remain mandatory.
 
 **8\. Digital Public Infrastructure (DPI)**
 
-* **Definition:** Foundational, population-scale digital rails—such as digital identity frameworks, instant payment switches, and secure data-exchange protocols—supported by public governance, legal frameworks, and operating institutions.  
-* **Acquisition Context:** DPGs and FOSS frequently serve as reusable open-source building blocks for DPI, but DPI encompasses the overarching societal rules, operating institutions, and governance arrangements.
+    * **Definition:** Foundational, population-scale digital rails—such as digital identity frameworks, instant payment switches, and secure data-exchange protocols—supported by public governance, legal frameworks, and operating institutions.  
+    * **Acquisition Context:** DPGs and FOSS frequently serve as reusable open-source building blocks for DPI, but DPI encompasses the overarching societal rules, operating institutions, and governance arrangements.
 
 **9\. Software Bill of Materials (SBOM)**
 
-* **Definition:** A formal, machine-readable inventory documenting the supply-chain components, third-party libraries, and hierarchical dependencies embedded within an application.  
-* **Acquisition Context:** Mandatory federal policy (Executive Order 14028, OMB M-22-18, and CISA guidance) requires contractors to deliver updated SBOMs as standard release artifacts to enable continuous vulnerability monitoring and rapid incident response (e.g., addressing zero-day risks like Log4Shell).
+    * **Definition:** A formal, machine-readable inventory documenting the supply-chain components, third-party libraries, and hierarchical dependencies embedded within an application.  
+    * **Acquisition Context:** Mandatory federal policy (Executive Order 14028, OMB M-22-18, and CISA guidance) requires contractors to deliver updated SBOMs as standard release artifacts to enable continuous vulnerability monitoring and rapid incident response (e.g., addressing zero-day risks like Log4Shell).
 
 **10\. Government Reuse Rights** (FAR Part 27 vs. FOSS Release)
 
-* **Definition:** The legal authority of the federal government to use, modify, reproduce, and share software across agencies.  
-* **Acquisition Context:**  
-  * Under FAR 27.404-1 and Clause 52.227-14, the government secures Unlimited Rights in custom software first produced under a federal contract.  
-  * Under the SHARE IT Act (P.L. 118-187) and OMB M-16-21, agencies are mandated to share custom source code for government-wide reuse, which can be satisfied via private, inter-agency repositories.  
-  * Government-wide reuse is distinct from public open-source release, which requires agency legal/security review, license attachment, and public repository publication.
+    * **Definition:** The legal authority of the federal government to use, modify, reproduce, and share software across agencies.  
+    * **Acquisition Context:**  
+        * Under FAR 27.404-1 and Clause 52.227-14, the government secures Unlimited Rights in custom software first produced under a federal contract.  
+        * Under the SHARE IT Act (P.L. 118-187) and OMB M-16-21, agencies are mandated to share custom source code for government-wide reuse, which can be satisfied via private, inter-agency repositories.  
+        * Government-wide reuse is distinct from public open-source release, which requires agency legal/security review, license attachment, and public repository publication.
 
 #### Pre-Session Check-In: Test Your Acquisition Instincts
 
-A quick 5-minute pulse check before our live session — no grades, no pressure\!
+A quick 5-minute pulse check before our live session — no grades, no pressure!
 
 Before we meet for our live workshop, take a few minutes to check your instincts against four quick procurement scenarios.
 
@@ -644,7 +644,7 @@ In our live session, we diagnosed proposal trade-offs and negotiated contract te
   * **FAR Part 27 & Clause 52.227-14 (Rights in Data—General):** Guidance on securing unlimited rights in custom deliverables and preventing contractors from asserting copyright in government-funded code without CO approval.  
   * **Commercial vs. Custom FOSS:** Practical rules for distinguishing preexisting commercial open-source packages from custom agency modifications.
 
-**👉 \[Download: Policy & Rights Reference Sheet (.docx / .pdf)\]**
+**👉 [\[Download: Policy & Rights Reference Sheet (.docx)\](https://github.com/CivicActions/ditap-curriculum-update/blob/ae180f2dcae66c5eaf74a56c50cd5b4abca18fe6/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Policy%20%26%20Rights%20Reference%20Sheet_%20Data%20Rights%2C%20Code%20Sharing%20%26%20Licensing.docx)**
 
 **Asset 2: FOSS Buyer Checklist & Bi-directional Release Guide**
 
