@@ -658,8 +658,7 @@ In our live session, we diagnosed proposal trade-offs and negotiated contract te
 
 **👉 [Download: FOSS Buyer Checklist & Release Guide (.docx)](https://github.com/CivicActions/ditap-curriculum-update/raw/333b427c7cddb7c80695b7e337f822fd637256af/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/FOSS%20Buyer%20Checklist%20%26%20Bi-directional%20Release%20Guide.docx)**
 
-#### Post-Session Scenario Knowledge Check (4 Questions in LMS)
-
+#### Post-Session Scenario Knowledge Check
 **Purpose & Context**  
 Please ensure you have completed the live 90-minute workshop before attempting this knowledge check. This knowledge check evaluates your ability to apply federal open-source procurement policies and the Digital Public Services Firm Readiness Model to realistic contracting scenarios.
 
@@ -736,7 +735,7 @@ Correct\! This tests both Bi-directional Capability (sanitized outbound security
 
 ####  Official Authorities & Statutory Policy Texts
 
-**Purpose:** Primary source legislative, executive, and regulatory references for acquisition leads, legal counsel, and Contracting Officers structuring solicitations or evaluating compliance requirements.  
+Purpose: Primary source legislative, executive, and regulatory references for acquisition leads, legal counsel, and Contracting Officers structuring solicitations or evaluating compliance requirements.  
 ---
 
 **1\. The SHARE IT Act (Public Law 118-187)**
