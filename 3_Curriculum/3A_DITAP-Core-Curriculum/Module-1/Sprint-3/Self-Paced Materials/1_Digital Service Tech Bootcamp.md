@@ -524,7 +524,7 @@ Federal buyers do not simply acquire code—they acquire the capability to opera
 
 ### Open Source in Practice 
 
-#### Foundations and Principles (pre-session preparation)
+**Foundations and Principles (pre-session preparation)**
 
 Estimated Completion Time: 15–20 Minutes \| Prerequisite for Live Virtual Session
 
@@ -683,7 +683,7 @@ In our live session, we diagnosed proposal trade-offs and negotiated contract te
   * **FAR Part 27 & Clause 52.227-14 (Rights in Data—General):** Guidance on securing unlimited rights in custom deliverables and preventing contractors from asserting copyright in government-funded code without CO approval.  
   * **Commercial vs. Custom FOSS:** Practical rules for distinguishing preexisting commercial open-source packages from custom agency modifications.
 
-**👉 [Download: Policy & Rights Reference Sheet (.docx)](https://github.com/CivicActions/ditap-curriculum-update/raw/ae180f2dcae66c5eaf74a56c50cd5b4abca18fe6/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Policy%20%26%20Rights%20Reference%20Sheet_%20Data%20Rights%2C%20Code%20Sharing%20%26%20Licensing.docx)**
+>**👉 [Download: Policy & Rights Reference Sheet (.docx)](https://github.com/CivicActions/ditap-curriculum-update/raw/ae180f2dcae66c5eaf74a56c50cd5b4abca18fe6/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Policy%20%26%20Rights%20Reference%20Sheet_%20Data%20Rights%2C%20Code%20Sharing%20%26%20Licensing.docx)**
 
 **Asset 2: FOSS Buyer Checklist & Bi-directional Release Guide**
 
@@ -695,7 +695,7 @@ In our live session, we diagnosed proposal trade-offs and negotiated contract te
   * **Phase 3: Multi-Vendor Federated Delivery:** SOW guardrails requiring contractors to participate in shared agile backlogs, publish Architecture Decision Records (ADRs), and collaborate with adjacent vendors without proprietary fees.  
   * **Phase 4: Exit-Readiness & Transition Verification:** Acceptance criteria mandating automated container build scripts and a tested 90-day transition drill to eliminate vendor lock-in.
 
-**👉 [Download: FOSS Buyer Checklist & Release Guide (.docx)](https://github.com/CivicActions/ditap-curriculum-update/raw/333b427c7cddb7c80695b7e337f822fd637256af/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/FOSS%20Buyer%20Checklist%20%26%20Bi-directional%20Release%20Guide.docx)**
+>**👉 [Download: FOSS Buyer Checklist & Release Guide (.docx)](https://github.com/CivicActions/ditap-curriculum-update/raw/333b427c7cddb7c80695b7e337f822fd637256af/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/FOSS%20Buyer%20Checklist%20%26%20Bi-directional%20Release%20Guide.docx)**
 
 #### Post-Session Scenario Knowledge Check
 **Purpose & Context**  
