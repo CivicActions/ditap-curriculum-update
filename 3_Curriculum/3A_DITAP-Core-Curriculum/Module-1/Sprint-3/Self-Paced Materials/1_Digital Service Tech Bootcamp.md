@@ -485,7 +485,7 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 ### What is Open Source Software?
  Free and Open Source Software (FOSS) is software distributed under licenses that grant users the legal rights to run, study, modify, and redistribute the code for any purpose. Rather than relying on closed, proprietary 'black boxes,' modern government systems are heavily assembled from open-source components. In federal acquisitions, adopting open source shifts the government's role from purchasing static software licenses to contracting for delivery, customization, and ongoing stewardship services.
 
- The Four Defining Software Freedoms:
+ **The Four Defining Software Freedoms:**
  1. Run: The freedom to execute the program for any purpose.
  2. Study: The freedom to inspect how the program works and adapt it to agency needs.
  3. Modify: The freedom to improve the software and fix defects directly.
@@ -495,9 +495,11 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 
 
 ### Key Conceptual Distinctions for Federal Buyers
- • FOSS: Software distributed with legal rights and licensing freedoms (run, study, modify, share). Governs code reuse, licensing obligations, and FAR Part 27 data-rights considerations.
- • Digital Public Goods (DPGs): Open-source software, data, AI models, standards, or content vetted against public-benefit, privacy, and 'do no harm' standards. Buyer Caution: DPG recognition does not prove a tool is secure, performant, or compliant with your agency's specific mission requirements.
- • Digital Public Infrastructure (DPI): Foundational societal digital rails (e.g., digital identity, instant payments, secure data exchange) supported by governance, operating institutions, and policy frameworks.
+- **FOSS:** Software distributed with legal rights and licensing freedoms (run, study, modify, share). Governs code reuse, licensing obligations, and FAR Part 27 data-rights considerations.
+  
+- **Digital Public Goods (DPGs):** Open-source software, data, AI models, standards, or content vetted against public-benefit, privacy, and 'do no harm' standards. Buyer Caution: DPG recognition does not prove a tool is secure, performant, or compliant with your agency's specific mission requirements.
+  
+- **Digital Public Infrastructure (DPI):** Foundational societal digital rails (e.g., digital identity, instant payments, secure data exchange) supported by governance, operating institutions, and policy frameworks.
 
 
 
