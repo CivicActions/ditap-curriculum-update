@@ -524,10 +524,6 @@ Federal buyers do not simply acquire code—they acquire the capability to opera
 
 ### Open Source in Practice 
 
-* Lesson 1: Foundations & Principles (Pre-Session: 15–20 mins)  
-* Lesson 2: Federal Acquisition & Lifecycle Practice (Post-Session: 15–20 mins)
-
-
 #### Foundations and Principles (pre-session preparation)
 
 Estimated Completion Time: 15–20 Minutes \| Prerequisite for Live Virtual Session
@@ -548,8 +544,8 @@ When procuring digital services built on open technologies, the government rarel
 
 To evaluate whether a delivery firm possesses the operational discipline to steward public technology, we utilize The Digital Public Services Firm Readiness Model v0.6.
 
-| FRAMEWORK DISCLAIMER The Readiness Model v0.6 is a working educational framework for examining delivery practices and evidence. Its readiness levels are not federal vendor ratings or compliance scores. Contracting officers must tailor requirements and evaluation factors to specific acquisitions under applicable FAR authorities. |
-| :---- |
+> Framework Disclaimer: The Readiness Model v0.6 is a working educational framework for examining delivery practices and evidence. Its readiness levels are not federal vendor ratings or compliance scores. Contracting officers must tailor requirements and evaluation factors to specific acquisitions under applicable FAR authorities. 
+
 
  
 
