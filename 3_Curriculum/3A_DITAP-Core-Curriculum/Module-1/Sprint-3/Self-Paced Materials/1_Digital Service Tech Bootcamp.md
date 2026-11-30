@@ -481,6 +481,45 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 
 ## Digital service tech topic: Open source software
 
+
+### What is Open Source Software?
+ Free and Open Source Software (FOSS) is software distributed under licenses that grant users the legal rights to run, study, modify, and redistribute the code for any purpose. Rather than relying on closed, proprietary 'black boxes,' modern government systems are heavily assembled from open-source components. In federal acquisitions, adopting open source shifts the government's role from purchasing static software licenses to contracting for delivery, customization, and ongoing stewardship services.
+
+ The Four Defining Software Freedoms:
+ 1. Run: The freedom to execute the program for any purpose.
+ 2. Study: The freedom to inspect how the program works and adapt it to agency needs.
+ 3. Modify: The freedom to improve the software and fix defects directly.
+ 4. Redistribute: The freedom to share copies, including modifications, so others benefit.
+ Note: Both permissive licenses (e.g., MIT, Apache 2.0) and copyleft licenses (e.g., GPL) are valid open-source licenses.
+
+
+
+### Key Conceptual Distinctions for Federal Buyers
+ • FOSS: Software distributed with legal rights and licensing freedoms (run, study, modify, share). Governs code reuse, licensing obligations, and FAR Part 27 data-rights considerations.
+ • Digital Public Goods (DPGs): Open-source software, data, AI models, standards, or content vetted against public-benefit, privacy, and 'do no harm' standards. Buyer Caution: DPG recognition does not prove a tool is secure, performant, or compliant with your agency's specific mission requirements.
+ • Digital Public Infrastructure (DPI): Foundational societal digital rails (e.g., digital identity, instant payments, secure data exchange) supported by governance, operating institutions, and policy frameworks.
+
+
+
+### Common Procurement Misconceptions
+ • Myth 1: 'Publicly visible code is automatically open source.' 
+-> Reality: Without an explicit OSI- or FSF-approved license, default copyright applies; the government has zero legal reuse rights.
+
+ • Myth 2: 'Open source software has zero lifecycle cost.' 
+-> Reality: While FOSS eliminates upfront software license fees, agencies must explicitly budget for hosting, custom integration, security monitoring, accessibility compliance, and skilled engineering support.
+
+ • Myth 3: 'Open source is inherently less secure than proprietary software.' 
+-> Reality: Code transparency allows independent researchers and government teams to inspect code and audit dependencies directly rather than relying on unverified vendor claims.
+
+ • Myth 4: 'The SHARE IT Act mandates universal public release.' 
+-> Reality: The SHARE IT Act (P.L. 118-187) requires government-wide code sharing and reuse, which is fully satisfied via internal inter-agency repositories, and includes statutory exemptions for sensitive systems.
+
+
+
+### Connecting to the Acquisition Lifecycle
+Federal buyers do not simply acquire code—they acquire the capability to operate, improve, and sustain a public service over time. In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model v0.6, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.
+
+
 ### Understanding open source software
 
 Open source software (OSS) is a type of software whose source code is legally available for anyone to view, modify, and distribute. This means users can see how the software works and make changes to their copy of it. To ensure the software remains open, its use and distribution are governed by various open source licenses. These licenses (MIT, BSD, GPL, AGPL, etc.) often define how the updated code must be shared with others, typically requiring that it also be made freely available. A community of developers maintains and improves OSS using collaborative tools to manage changes and address issues like bugs and feature requests. Today, OSS is fundamental to almost all modern digital services, providing benefits like cost reduction, increased innovation, and enhanced security.
