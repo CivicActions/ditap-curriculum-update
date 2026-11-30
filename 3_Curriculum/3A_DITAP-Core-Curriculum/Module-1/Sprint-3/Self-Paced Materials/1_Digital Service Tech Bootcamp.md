@@ -518,7 +518,9 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 
 
 ### Connecting to the Acquisition Lifecycle
-Federal buyers do not simply acquire code—they acquire the capability to operate, improve, and sustain a public service over time. **In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model v0.6, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.**
+Federal buyers do not simply acquire code—they acquire the capability to operate, improve, and sustain a public service over time. 
+
+**In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model v0.6, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.**
 
 ### Open Source in Practice 
 
