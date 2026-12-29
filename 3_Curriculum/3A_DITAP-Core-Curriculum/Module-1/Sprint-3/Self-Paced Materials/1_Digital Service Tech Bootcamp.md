@@ -504,17 +504,13 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 
 
 ### Common Procurement Misconceptions
-- **Myth 1:** 'Publicly visible code is automatically open source.' 
-    - -> Reality: Without an explicit OSI- or FSF-approved license, default copyright applies; the government has zero legal reuse rights.
 
-- **Myth 2:** 'Open source software has zero lifecycle cost.' 
-    - -> Reality: While FOSS eliminates upfront software license fees, agencies must explicitly budget for hosting, custom integration, security monitoring, accessibility compliance, and skilled engineering support.
-
-- **Myth 3:** 'Open source is inherently less secure than proprietary software.' 
-    - -> Reality: Code transparency allows independent researchers and government teams to inspect code and audit dependencies directly rather than relying on unverified vendor claims.
-
-- **Myth 4:** 'The SHARE IT Act mandates universal public release.' 
-    - -> Reality: The SHARE IT Act (P.L. 118-187) requires government-wide code sharing and reuse, which is fully satisfied via internal inter-agency repositories, and includes statutory exemptions for sensitive systems.
+| Myth | Reality |
+| :--- | :--- |
+| **Myth 1:** Publicly visible code is automatically open source. | Without an explicit OSI- or FSF-approved license, default copyright applies; the government has zero legal reuse rights. |
+| **Myth 2:** Open source software has zero lifecycle cost. | While FOSS eliminates upfront software license fees, agencies must explicitly budget for hosting, custom integration, security monitoring, accessibility compliance, and skilled engineering support. |
+| **Myth 3:** Open source is inherently less secure than proprietary software. | Code transparency allows independent researchers and government teams to inspect code and audit dependencies directly rather than relying on unverified vendor claims. |
+| **Myth 4:** The SHARE IT Act mandates universal public release. | The SHARE IT Act (P.L. 118-187) requires government-wide code sharing and reuse, which is fully satisfied via internal inter-agency repositories, and includes statutory exemptions for sensitive systems. |
 
 
 ### Connecting to the Acquisition Lifecycle
