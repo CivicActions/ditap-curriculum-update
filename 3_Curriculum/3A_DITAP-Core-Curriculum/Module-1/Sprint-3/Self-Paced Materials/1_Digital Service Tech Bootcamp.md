@@ -532,9 +532,11 @@ Free and Open Source Software (FOSS) is defined by legal rights granted through 
 * **Copyleft Licenses** (GPL, LGPL): Grant the same core freedoms, but attach reciprocal conditions requiring that redistributed modifications remain available under the same licensing terms.
 
 **Contracting Takeaway:** 
+
 Both permissive and copyleft licenses are legitimate FOSS licenses. Understanding this distinction is essential when determining whether contractor customizations will be combined with proprietary agency systems or released back to the public commons.
 
 **The Delivery Bridge & The Readiness Model Quad:**  
+
 When procuring digital services built on open technologies, the government rarely interfaces with decentralized open-source developer communities directly. Instead, a delivery team (either an external contractor or an internal agency digital unit) acts as a bridge connecting public mission needs, agency accountability, and upstream software ecosystems.
 
 #### The Digital Public Services Firm Readiness Model 
